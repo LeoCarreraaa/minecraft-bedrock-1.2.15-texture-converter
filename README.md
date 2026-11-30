@@ -6,7 +6,7 @@ A lightweight Windows batch tool that automatically converts modern Minecraft Be
 
 ## ✨ What This Tool Fixes
 Modern Bedrock resource packs fail to import (`"Could not parse pack"`) or load with default textures on Minecraft 1.2.15 due to engine and file structure changes introduced after *The Flattening* (1.13+):
-* **Legacy `manifest.json`:** Generates a valid `format_version: 1` manifest with `"min_engine_version":` and fresh UUIDs encoded in UTF-8 without BOM.
+* **Legacy `manifest.json`:** Generates a valid `format_version: 1` manifest with `"min_engine_version": [1, 2, 15]` and fresh UUIDs encoded in UTF-8 without BOM.
 * **Removes Incompatible JSONs:** Strips modern `textures_list.json`, `terrain_texture.json`, `item_texture.json`, and `.texture_set.json` files that cause 1.2.15 to abort texture loading.
 * **Flattening Texture Renaming:** Automatically maps over 180 modern block, item, colored concrete, terracotta, stained glass, and entity (`horse2` -> `horse`) filenames back to their legacy 1.2 filenames.
 * **iOS-Compatible Packaging:** Outputs both an unpacked folder (ready for **3uTools / iTunes**) and a clean `.mcpack` archive with UNIX forward slashes (`/`).
